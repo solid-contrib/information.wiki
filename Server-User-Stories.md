@@ -21,3 +21,7 @@ As a project manager, I want to use Web Access Control to restrict participation
 ***
 
 As a operator of Internet services for a large non-profit, I want to maintain a stable Solid server for our community so that we can interact with them safely.
+
+***
+
+As a citizen, I want to use an identity verified by my government so that I can we can trust each other's identity in my country.
